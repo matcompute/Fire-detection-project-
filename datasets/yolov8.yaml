@@ -1,0 +1,7 @@
+names:
+  0: fire
+  1: smoke
+nc: 2
+test: /workspace/fire-detection-project/datasets/yolo-dataset/test
+train: /workspace/fire-detection-project/datasets/yolo-dataset/train
+val: /workspace/fire-detection-project/datasets/yolo-dataset/valid

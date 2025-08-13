@@ -1,0 +1,12 @@
+# Ignore datasets
+datasets/
+
+# Ignore output files
+output/
+
+# Ignore notebook checkpoints
+**/.ipynb_checkpoints/
+
+# Ignore other large or temporary files
+*.pt
+*.weights
